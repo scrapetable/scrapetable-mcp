@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.scrapetable/mcp",
+  "title": "ScrapeTable",
+  "description": "Google Maps business search, website emails and socials, and open data on chains, cars and more.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.scrapetable.com/docs/mcp",
+  "repository": {
+    "url": "https://github.com/scrapetable/scrapetable-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.scrapetable.com/logo.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.scrapetable.com/mcp"
+    }
+  ]
+}
