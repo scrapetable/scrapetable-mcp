@@ -1,4 +1,6 @@
 # ScrapeTable MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-scrapetable-scrapetable-mcp-dabcb9e6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-scrapetable-scrapetable-mcp-dabcb9e6)
+
 
 Hosted MCP server for [ScrapeTable](https://www.scrapetable.com): find businesses on Google Maps, pull emails and socials from their websites and look up open data on chains, movies, cars, sports and companies.
 
